@@ -1,0 +1,124 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#191713">
+<title>SADO BISA | Everything West Sumatra</title>
+<meta name="description" content="Discover West Sumatra with SADO BISA. Explore destinations, culture, culinary and local experiences.">
+
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#f5f1e8;color:#201d17;font-family:Arial,sans-serif}
+header{background:#191713;color:white;padding:18px 7%;display:flex;justify-content:space-between;align-items:center}
+.logo{font-size:21px;font-weight:bold;letter-spacing:3px;color:#dfb95f}
+.logo small{display:block;font-size:9px;letter-spacing:2px;color:white;margin-top:5px}
+nav a{color:white;text-decoration:none;margin-left:18px;font-size:12px}
+.hero{background:linear-gradient(120deg,#171510,#51432b);color:white;padding:115px 9%;min-height:520px}
+.tag{color:#dfb95f;letter-spacing:3px;font-size:11px}
+h1{font-family:Georgia,serif;font-size:clamp(38px,7vw,68px);line-height:1.12;max-width:750px}
+h1 em,h2 em{color:#dfb95f}
+.hero p{max-width:480px;line-height:1.8;color:#ddd}
+.btn{display:inline-block;background:#dfb95f;color:#191713;padding:15px 22px;text-decoration:none;font-weight:bold;margin-top:20px;font-size:12px}
+section{padding:75px 9%}
+h2{font: bold 40px Georgia,serif}
+.intro{max-width:650px;line-height:1.9;color:#69645a}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}
+.card{background:white;padding-bottom:20px}
+.photo{height:170px;background:linear-gradient(140deg,#7d8b78,#283d35)}
+.card:nth-child(2) .photo{background:linear-gradient(140deg,#80a5a2,#244653)}
+.card:nth-child(3) .photo{background:linear-gradient(140deg,#b29a70,#51402c)}
+.card:nth-child(4) .photo{background:linear-gradient(140deg,#a1a17d,#4b5139)}
+.card:nth-child(5) .photo{background:linear-gradient(140deg,#75a0a4,#294b55)}
+.card:nth-child(6) .photo{background:linear-gradient(140deg,#b18b62,#623c30)}
+.card h3{font: bold 23px Georgia,serif;margin:18px}
+.card p{font-size:12px;line-height:1.7;color:#777;margin:0 18px}
+.dark{background:#191713;color:white}
+.dark p{color:#ccc;line-height:1.9}
+.values{display:grid;grid-template-columns:repeat(3,1fr);gap:25px;margin-top:35px}
+.values div{border-top:1px solid #71664f;padding-top:15px}
+.contact{text-align:center;background:#29241b;color:white}
+footer{background:#111;color:#aaa;padding:25px 7%;text-align:center;font-size:11px}
+@media(max-width:650px){
+header{padding:15px 5%;flex-wrap:wrap}
+nav{width:100%;margin-top:18px}
+nav a{margin:0 12px 0 0}
+.hero{padding:85px 7%}
+section{padding:60px 7%}
+.cards{grid-template-columns:1fr 1fr;gap:12px}
+.card h3{font-size:19px;margin:13px}
+.card p{margin:0 13px}
+.values{grid-template-columns:1fr}
+}
+@media(max-width:390px){.cards{grid-template-columns:1fr}}
+</style>
+</head>
+
+<body>
+<header>
+<div class="logo">SADO BISA
+<small>EVERYTHING WEST SUMATRA</small>
+</div>
+<nav>
+<a href="#explore">Explore</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<main>
+<div class="hero">
+<div class="tag">DISCOVER THE LAND OF MINANGKABAU</div>
+<h1>More than a destination.<br><em>A story waiting to be found.</em></h1>
+<p>Jelajahi alam, budaya, kuliner dan cerita lokal Sumatera Barat bersama SADO BISA.</p>
+<a class="btn" href="#explore">EXPLORE WEST SUMATRA ↗</a>
+</div>
+
+<section>
+<div class="tag">A WORLD OF POSSIBILITIES</div>
+<h2>One place.<br><em>Many ways to explore.</em></h2>
+<p class="intro">Sumatera Barat punya banyak cerita. Dari pantai dan pulau tropis hingga pegunungan, tradisi, budaya dan kuliner. Temukan semuanya bersama kami.</p>
+</section>
+
+<section id="explore" style="background:#eee9de">
+<div class="tag">THE REGION, YOUR WAY</div>
+<h2>Explore <em>West Sumatra</em></h2>
+<div class="cards">
+<div class="card"><div class="photo"></div><h3>Pulau Mandeh</h3><p>Teluk, pulau kecil dan panorama pesisir.</p></div>
+<div class="card"><div class="photo"></div><h3>Mentawai</h3><p>Alam bahari dan warisan budaya kepulauan.</p></div>
+<div class="card"><div class="photo"></div><h3>Bukittinggi</h3><p>Kota sejuk dan panorama Ngarai Sianok.</p></div>
+<div class="card"><div class="photo"></div><h3>Pagaruyung</h3><p>Warisan budaya dan rumah gadang Minangkabau.</p></div>
+<div class="card"><div class="photo"></div><h3>Danau Maninjau</h3><p>Danau vulkanik dan lanskap perbukitan.</p></div>
+<div class="card"><div class="photo"></div><h3>Padang</h3><p>Gerbang Sumatera Barat dan surga kuliner.</p></div>
+</div>
+</section>
+
+<section class="dark" id="about">
+<div class="tag">THE SADO BISA WAY</div>
+<h2>Rooted in place.<br><em>Open to the world.</em></h2>
+<div class="values">
+<div><h3>Local Insight</h3><p>Informasi dan perspektif dari masyarakat lokal.</p></div>
+<div><h3>Meaningful Discovery</h3><p>Menemukan tempat dan pengalaman autentik.</p></div>
+<div><h3>Connected Journeys</h3><p>Menghubungkan wisatawan dengan layanan lokal.</p></div>
+</div>
+</section>
+
+<section class="contact" id="contact">
+<div class="tag">YOUR STORY STARTS HERE</div>
+<h2>Ready to discover<br><em>something different?</em></h2>
+<p>Ceritakan rencana perjalananmu kepada kami.</p>
+<a class="btn" href="https://wa.me/?text=Halo%20SADO%20BISA%2C%20saya%20ingin%20bertanya%20tentang%20wisata%20Sumatera%20Barat." target="_blank">CONTACT US ↗</a>
+</section>
+</main>
+
+<footer>
+<strong>SADO BISA</strong> — EVERYTHING WEST SUMATRA
+<br><br>© <span id="year"></span> SADO BISA. All rights reserved.
+</footer>
+<script>
+document.getElementById("year").textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
